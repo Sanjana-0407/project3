@@ -1,0 +1,244 @@
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* ensures vertical alignment */
+  background-color: #2e6e2e; /* dark green */
+  padding: 22px 24px;
+  font-family: "Poppins", sans-serif;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo / Title */
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: white;
+}
+
+/* Navigation links container */
+.nav-links {
+  display: flex;
+  gap: 18px; /* spacing between buttons */
+  align-items: center; /* align links vertically */
+}
+
+/* Nav links style */
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.nav-links a:hover {
+  background-color: #3b8a3b; /* slightly lighter green on hover */
+}
+
+/* Profile section */
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 24px;
+}
+
+/* Profile picture */
+.profile-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Username */
+.username {
+  font-weight: 500;
+  display: flex;
+  align-items: center; /* vertical alignment */
+}
+
+/* Logout button */
+.logout-btn {
+  background-color: white;
+  color: #2e6e2e;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+}
+
+.logout-btn:hover {
+  background-color: #d9f0d9;
+  color: #2e6e2e;
+}
+
+/* Ensure navbar-right groups nav + profile correctly */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* space between nav links and profile */
+}
+/* Dropdown Menu */
+.settings-dropdown {
+  position: absolute;
+  top: 70px;
+  right: 24px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 180px;
+  font-family: "Poppins", sans-serif;
+  animation: fadeIn 0.2s ease-in-out;
+  z-index: 999;
+}
+
+.dropdown-item {
+  background: white;
+  border: none;
+  color: #2e6e2e;
+  font-weight: 500;
+  text-align: left;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.dropdown-item:hover {
+  background: #eaf6ea;
+}
+
+/* Language selector inside dropdown */
+.language-label {
+  font-size: 0.85rem;
+  color: #2e6e2e;
+  margin-right: 6px;
+}
+
+.language-selector {
+  width: 100%;
+  background: #f6fff6;
+  border: 1px solid #d9f0d9;
+  border-radius: 6px;
+  padding: 6px;
+  color: #2e6e2e;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.language-selector:hover {
+  background: #e6f6e6;
+}
+
+/* Fade animation for dropdown */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* --- Canva-style Modal --- */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.modal-content {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  width: 340px;
+  animation: fadeIn 0.25s ease-in-out;
+  text-align: left;
+}
+
+.modal-content h3 {
+  color: #2e6e2e;
+  margin-bottom: 15px;
+  font-family: "Poppins", sans-serif;
+}
+
+.modal-field {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-field label {
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: #2e6e2e;
+}
+
+.modal-field input {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #cdeac0;
+  font-size: 0.95rem;
+  transition: 0.2s;
+}
+
+.modal-field input:focus {
+  outline: none;
+  border-color: #2e6e2e;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.save-btn,
+.cancel-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.save-btn {
+  background-color: #2e6e2e;
+  color: white;
+}
+
+.save-btn:hover {
+  background-color: #3b8a3b;
+}
+
+.cancel-btn {
+  background-color: #eaf6ea;
+  color: #2e6e2e;
+}
+
+.cancel-btn:hover {
+  background-color: #d9f0d9;
+}

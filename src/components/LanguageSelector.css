@@ -1,0 +1,10 @@
+.language-selector {
+  margin-left: 15px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 500;
+  background: white;
+  color: #2e6e2e;
+  cursor: pointer;
+}
